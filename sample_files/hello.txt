@@ -1,0 +1,1 @@
+SentinelFIM demo file. Edit this file and run a scan to see MODIFIED status.\n

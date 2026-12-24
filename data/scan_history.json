@@ -1,0 +1,52 @@
+[
+  {
+    "scanned_at": "2026-12-24T22:31:18.045392+00:00",
+    "root_folder": "D:\\SentinelFIM\\sample_files",
+    "total_files": 2,
+    "summary": {
+      "UNCHANGED": 2,
+      "MODIFIED": 0,
+      "NEW": 0,
+      "DELETED": 0
+    },
+    "results": [
+      {
+        "file": ".gitkeep",
+        "status": "UNCHANGED",
+        "baseline_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "current_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "file": "hello.txt",
+        "status": "UNCHANGED",
+        "baseline_sha256": "050ca754ec00fb1b8cfd0b8032b21214092e420857eacc8dce8a34bc6d1191f5",
+        "current_sha256": "050ca754ec00fb1b8cfd0b8032b21214092e420857eacc8dce8a34bc6d1191f5"
+      }
+    ]
+  },
+  {
+    "scanned_at": "2026-12-24T22:35:21.648467+00:00",
+    "root_folder": "C:\\Users\\shind\\OneDrive\\Desktop\\test",
+    "total_files": 2,
+    "summary": {
+      "UNCHANGED": 2,
+      "MODIFIED": 0,
+      "NEW": 0,
+      "DELETED": 0
+    },
+    "results": [
+      {
+        "file": "Assignment 3 py.pdf",
+        "status": "UNCHANGED",
+        "baseline_sha256": "323de3b237afb338ac7740f70fb4837862b6d7d3750bd0b8e8b4ef355e8c0689",
+        "current_sha256": "323de3b237afb338ac7740f70fb4837862b6d7d3750bd0b8e8b4ef355e8c0689"
+      },
+      {
+        "file": "Assignment 8.pdf",
+        "status": "UNCHANGED",
+        "baseline_sha256": "0334631c6ac2404645c8840852995ef4d594fa39eaa301355fd43f307fff25b0",
+        "current_sha256": "0334631c6ac2404645c8840852995ef4d594fa39eaa301355fd43f307fff25b0"
+      }
+    ]
+  }
+]
