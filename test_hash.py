@@ -1,17 +1,15 @@
-"""Quick manual test for the SentinelFIM SHA-256 engine."""
 
-from pathlib import Path
+import hashlib
+
 from src.integrity import calculate_sha256
 
-file_path = Path("sample_files") / "hello.txt"
 
-result = calculate_sha256(file_path)
+def test_calculate_sha256(tmp_path):
+    test_file = tmp_path / "sample.txt"
+    test_file.write_text("Hello SentinelFIM", encoding="utf-8")
 
-print(f"File: {file_path}")
-print(f"SHA-256: {result}")
-print(f"Hash length: {len(result)}")
+    expected = hashlib.sha256(
+        b"Hello SentinelFIM"
+    ).hexdigest()
 
-if len(result) == 64:
-    print("SUCCESS: SHA-256 hash generated correctly.")
-else:
-    print("ERROR: Unexpected hash length.")
+    assert calculate_sha256(test_file) == expected
