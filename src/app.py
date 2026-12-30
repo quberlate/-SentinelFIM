@@ -1,9 +1,17 @@
 from pathlib import Path
+import sys
+
+# Add project root to Python path
+ROOT_DIR = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT_DIR))
+
 import streamlit as st
 import pandas as pd
+
 from src.baseline import create_baseline, load_baseline
 from src.scanner import scan_folder, load_scan_history
 from src.reports import report_to_csv, report_to_html
+
 
 st.set_page_config(page_title="SentinelFIM", page_icon="🛡️", layout="wide")
 st.markdown("""<style>
