@@ -2,7 +2,7 @@
 
 **A Python-based File Integrity Monitoring (FIM) application that detects unauthorized changes to files using SHA-256 cryptographic hashing.**
 
-[🚀 Live Demo](YOUR_STREAMLIT_URL) | [💻 GitHub Repository](YOUR_GITHUB_REPO_URL)
+[🚀 Live Demo](https://sentinelfim-pratham.streamlit.app/) | [💻 GitHub Repository](https://github.com/quberlate/-SentinelFIM)
 
 ---
 
